@@ -20,22 +20,8 @@ In cases where the predefined components are insufficient, the analyst can fall 
 The available analyses, such as the call-graph or the control-flow-graph, are tailored to the instrumentation needs and offer abstraction of the complex compiler technology used.
 Additional code transformation and instrumentation abstractions enable easy interfacing with different analysis tools.
 
-We use our two InstRO prototypes, either based on the ROSE source-to-source framework or on the CLANG compiler framework, to showcase the flexibility and possibilities offered by our design with four instances of performance questions of relevance.
+The current InstRO prototype is either based on the ROSE source-to-source framework or on the CLANG compiler framework.
 
-First, we present a novel call-context tracking technique, called call-path differentiation (CPD), that allows in many cases considerably cheaper call-context tracking than with existing methods.
-We apply this technique in sampling, where we replace unwinding with CPD based instrumentation, providing a performance benefit in many instances when compared to existing sampling tools.
-In half of all test-cases, we achieved lower overheads than a state-of-the-art sampling tool at sampling rates of 1000 Hz.
+## Index
 
-Second, we extend instrumentation to cover other constructs besides the established functions, adding control constructs, such as loops, to the instrumentation process.
-We limit the measurement overhead by applying a simple heuristic cost-model enabling us to measure applications with a fixed amount for the overhead, which current methods can not.
-This enables measurement of key driving loop-structures and functions of the SPEC MPI 104.MILC benchmark with less than 3% overhead.
-
-In the third example, we apply the InstRO technology to overview-measurements, i.e. the initial measurement without prior information in order to capture performance information for as many constructs as possible, without generating too much overhead.
-Existing full instrumentation fails here with overheads exceeding orders of magnitude for our three test-cases.
-Using InstRO to customize a novel call-graph based selection scheme, we were able to achieve usable overview measurements with less than 10% overhead.
-
-The fourth example showcases current work in progress, where we apply the transformation capability of InstRO to isolate call-context specific to performance measurement.
-This approach can even be applied to the frequently used MPI library interposition measurement approach.
-
-In summary, these individual examples show that the InstRO design and prototypes enable new instrumentation schemes.
-Altogether, we believe that the instrumentation philosophy we present in this thesis will provide HPC analysts with another powerful tool that empowers them for extensive and productive performance exploration of sophisticated and substantial HPC codes.
+## Related work, publications and literature
