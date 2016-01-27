@@ -25,3 +25,5 @@ The current InstRO prototype is either based on the ROSE source-to-source framew
 ## Index
 
 ## Related work, publications and literature
+
+##Licence
