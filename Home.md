@@ -1,5 +1,5 @@
 # The InstRO Wiki.
-# **WORK IN PROGRESS**
+Attention: At this point this wiki is **WORK IN PROGRESS**
 
 ## Current highlighted projects:
 1. [InstRO Documentation Project](https://github.com/InstRO/InstRO/projects/1)
