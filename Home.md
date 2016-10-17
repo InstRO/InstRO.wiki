@@ -1,10 +1,16 @@
 # Welcome to the InstRO Wiki.
 
-Current Issues and TODO's
+## Current highlighted projects:
+1. [InstRO Documentation Project](https://github.com/InstRO/InstRO/projects/1)
+2. InstRO for FORTRAN (TU Darmstadt, Masterthesis)
 
-### Index:
+## Index:
 1. [Introduction to InstRO](https://github.com/InstRO/InstRO/wiki/Instroduction-to-InstRO)
 2. [Using InstRO]()
-3. [InstRO Design]()
-3.1. [Analyst Interface]()
-3.2. [Tooling Interface]()
+3. [Build Requirements]()
+4. [InstRO Design]()
+5. [Analyst Interface]()
+6. [Tooling Interface]()
+7. [Examples]()
+
+## Publications related to InstRO
