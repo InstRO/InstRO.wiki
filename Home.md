@@ -15,3 +15,4 @@ Attention: At this point this wiki is **WORK IN PROGRESS**
 7. [Examples]()
 
 ## Publications related to InstRO
+[A list of publications and related work in context of InstRO.](https://github.com/InstRO/InstRO/wiki/Publications-and-References)
