@@ -1,0 +1,4 @@
+# Publications involving InstRO
+* [C. Iwainsky, J. P. Lehr and C. Bischof, "Compiler Supported Sampling through Minimalistic Instrumentation," 2014 43rd International Conference on Parallel Processing Workshops, Minneapolis, MN, 2014, pp. 166-175.](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7103451&isnumber=7103416)
+* [C. Iwainsky and C. Bischof, "Calltree-Controlled Instrumentation for Low-Overhead Survey Measurements," 2016 IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW), Chicago, IL, 2016, pp. 1668-1677](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7530067&isnumber=7529833) _(doi:10.1109/IPDPSW.2016.54)_.
+* [C. Iwainsky, "InstRO: A Component-Based Toolbox For Performance Instrumentation", Shaker, Aachen, Germany, 2016](http://www.shaker.eu/shop/978-3-8440-4562-8) _(doi:10.2370/9783844045628)_.
