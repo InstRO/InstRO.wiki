@@ -28,3 +28,4 @@ The current InstRO prototype is either based on the ROSE source-to-source framew
 
 ##Licence
 ![](https://github.com/InstRO/InstRO/wiki/InstRO/test.png)
+[[https://github.com/InstRO/InstRO/wiki/InstRO/Test.png|alt=octocat]]
